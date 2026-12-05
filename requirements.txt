@@ -1,0 +1,8 @@
+streamlit
+numpy
+plotly
+
+# Optional Level-2 encoder (the app automatically falls back to the offline
+# rule-based engine if these are absent — no downloads happen at run time):
+# transformers
+# torch
